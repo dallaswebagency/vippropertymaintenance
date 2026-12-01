@@ -8,6 +8,8 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"VIP Property Maintenance","description":"Premium property maintenance across the Greater Toronto Area: spring and fall clean-ups, weekly maintenance, lawn levelling, pruning, gardening, planting, snow and ice removal, deck refinishing and paver maintenance.","telephone":"+1-905-225-1717","email":"Info@VIPPropertyMaintenance.ca","areaServed":["Markham","Richmond Hill","North York","Thornhill","Pickering","Ajax","Stouffville","Uxbridge","Port Perry"],"address":{"@type":"PostalAddress","addressRegion":"ON","addressCountry":"CA"}}</script>
+<!-- TODO (add real details when VIP supplies them): streetAddress, openingHours, aggregateRating (only a real Google score and count), sameAs (Google Business Profile URL) -->
 <style>
 :root{--forest:#0F2B22;--green:#1F6B4A;--leaf:#B9C0C6;--lime:#E4B84A;--sun:#E4B84A;--paper:#F5F4EE;--cream:#ECE9DD;--sage:#DDE8DF;--ink:#13261E;--muted:#55655C;--line:rgba(15,43,34,.12);--serif:'Fraunces',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif;--sh:0 24px 60px -30px rgba(15,43,34,.45)}
 *,*::before,*::after{box-sizing:border-box}
@@ -499,6 +501,29 @@ body.menu-open .nv .nv-burger{background:transparent;border-color:rgba(255,255,2
 .qt{background:linear-gradient(160deg,var(--green),var(--forest) 62%)}
 @media (max-width:720px){.hx-g{top:12px;right:12px;padding:8px 12px}.hx-g b{font-size:22px}}
 
+
+.pf{background:var(--forest);color:#fff;padding:34px 0}
+.pf-g{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pf-g div{display:flex;flex-direction:column;gap:2px;padding-left:18px;border-left:2px solid var(--lime)}
+.pf-g b{font:600 clamp(26px,3vw,40px)/1.05 var(--serif);color:var(--lime)}
+.pf-g span{font-size:14px;color:#cfe0c8;font-weight:600}
+.sn{padding:100px 0;background:linear-gradient(160deg,#0F2B22,#17483A);color:#fff}
+.sn-g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.sn-pic img{width:100%;height:560px;object-fit:cover;border-radius:28px;box-shadow:0 40px 90px -40px rgba(0,0,0,.6)}
+.sn .h{color:#fff}.sn .h em{color:var(--lime)}
+.sn-copy>p{color:#d4e5cd;font-size:17px;margin:18px 0 20px}
+.sn-pts{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.sn-pts li{display:inline-flex;align-items:center;gap:8px;padding:9px 16px 9px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-weight:700;font-size:14.5px}
+.sn-pts svg{width:22px;height:22px;padding:4px;border-radius:50%;background:var(--lime);color:var(--forest);stroke-width:2.8}
+.sn-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.sn-fq{display:grid;gap:10px}
+.sn .fq{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.sn .fq summary{font-size:17px;padding:14px 0}
+.sn .fq summary i{background:rgba(255,255,255,.12)}.sn .fq summary i::before,.sn .fq summary i::after{background:var(--lime)}
+.sn .fq[open]{background:rgba(228,184,74,.14);border-color:var(--lime)}
+@media (max-width:1024px){.sn-g{grid-template-columns:1fr;gap:40px}.sn-pic img{height:380px}.pf-g{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.sn{padding:72px 0}.pf-g{gap:16px}.sn-btns .b{flex:1 1 100%}}
+.qz-snow[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -568,12 +593,21 @@ body.menu-open .nv .nv-burger{background:transparent;border-color:rgba(255,255,2
     <div class="hx-copy">
       <span class="tag rv"><svg aria-hidden="true"><use href="#i-badge"/></svg>Over 35 years experience</span>
       <h1 id="hx-h" class="rv d1"><span class="ln">Premium Property</span> <span class="ln">Maintenance,</span> <em class="ln">Done Right</em></h1>
-      <p class="rv d2">Five core services. One reliable crew. Serving homeowners across the GTA.</p>
+      <p class="rv d2">Nine services. One reliable crew. Serving homeowners across the GTA.</p>
       <div class="hx-btns rv d3"><a class="b b-lime b-xl" href="#quote">Get Your Free Quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-glass b-xl" href="tel:+19052251717"><svg aria-hidden="true"><use href="#i-phone"/></svg>905-225-1717</a></div>
       <ul class="hx-ticks rv d3"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Same-day response</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Written quote within 48 hours</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>On time, every time</li></ul>
     </div>
     <div class="hx-g rv d3"><div><b>35+</b><small>years experience</small></div></div>
   </div>
+</section>
+
+<section class="pf" aria-label="Why homeowners choose VIP"><div class="w pf-g">
+  <div><b>35+</b><span>years experience</span></div>
+  <div><b>Same day</b><span>response to every enquiry</span></div>
+  <div><b>48 hrs</b><span>to a clear written quote</span></div>
+  <div><b>9</b><span>GTA cities served</span></div>
+</div>
+<!-- PROOF SLOTS: add only real details from VIP here: Google review score and count, insurance, memberships, year started, business address and hours. -->
 </section>
 
 <section class="sv" id="services" aria-labelledby="sv-h"><div class="w">
@@ -585,6 +619,20 @@ body.menu-open .nv .nv-burger{background:transparent;border-color:rgba(255,255,2
   <div class="sv-track" id="svTrack" tabindex="0" aria-label="Services, scroll sideways"><article class="sc rv d0"><a href="https://vippropertymaintenance.lovable.app/services/spring-fall-cleanups"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/518a4a6d-4922-4297-a460-aeec524b01b8/fall-cleanup.jpg" alt="Spring & Fall Clean-ups" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span></div><div class="sc-body"><b>Spring & Fall Clean-ups</b><p>Seasonal resets that bring your yard back to life.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d1"><a href="https://vippropertymaintenance.lovable.app/services/weekly-maintenance"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/0b2c687c-4c9c-4dc6-9195-0495ea21be1a/weekly-maintenance.webp" alt="Weekly Property Maintenance" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-calendar"/></svg></span></div><div class="sc-body"><b>Weekly Property Maintenance</b><p>Consistent weekly visits that keep your property camera-ready.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d2"><a href="https://vippropertymaintenance.lovable.app/services/lawn-levelling-rejuvenation"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/15d88481-9944-41a1-860f-6341890e1233/lawn-care.jpg" alt="Lawn Levelling / Rejuvenation" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-sliders"/></svg></span></div><div class="sc-body"><b>Lawn Levelling / Rejuvenation</b><p>Top dressing, overseeding and levelling for a thick, even lawn.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d3"><a href="https://vippropertymaintenance.lovable.app/services/pruning"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/3b8c97e5-1051-4254-89c8-52afbd6c89b9/pruning.jpg" alt="Pruning" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-scissors"/></svg></span></div><div class="sc-body"><b>Pruning</b><p>Expert pruning that keeps trees, shrubs and hedges healthy and sharp.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d0"><a href="https://vippropertymaintenance.lovable.app/services/gardening"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/91cd8c7c-afb8-4f2f-851c-15974896bdf6/garden.webp" alt="Gardening Services" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-flower"/></svg></span></div><div class="sc-body"><b>Gardening Services</b><p>Hands-on garden care: weeding, edging, mulching and detail work.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d1"><a href="https://vippropertymaintenance.lovable.app/services/planting"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/60d0b377-4409-4fde-8548-b26c53c936ce/planting.webp" alt="Planting" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-sprout"/></svg></span></div><div class="sc-body"><b>Planting</b><p>Trees, shrubs, perennials and annuals, planted right the first time.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d2"><a href="https://vippropertymaintenance.lovable.app/services/snow-ice-removal"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/c3d71a5f-9a5d-4c9e-86a4-f346cbf21863/snow-truck.jpg" alt="Snow & Ice Removal" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-snow"/></svg></span></div><div class="sc-body"><b>Snow & Ice Removal</b><p>Reliable plowing, shovelling and ice control all winter long.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d3"><a href="https://vippropertymaintenance.lovable.app/services/deck-refinishing"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/e10aab6b-b352-4a77-bf4d-ef309148e143/deck-refinishing.webp" alt="Deck Refinishing" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-brush"/></svg></span></div><div class="sc-body"><b>Deck Refinishing</b><p>Pressure wash, sand and stain: decks brought back to life.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article><article class="sc rv d0"><a href="https://vippropertymaintenance.lovable.app/services/paver-maintenance"><div class="sc-img"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/47e1cedb-2ab5-434c-bfdb-88af70fe97f1/paver-washing.webp" alt="Paver Maintenance" loading="lazy" width="760" height="507"><span class="sc-ic"><svg aria-hidden="true"><use href="#i-grid"/></svg></span></div><div class="sc-body"><b>Paver Maintenance</b><p>Re-level, pressure wash, new polymeric sand and seal. Paver restoration done right.</p><span class="sc-more">Learn more <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></article></div>
   <div class="w"><div class="sv-bar"><span id="svBar"></span></div></div>
 </section>
+
+
+<section class="sn" id="snow" aria-labelledby="sn-h"><div class="w sn-g">
+  <div class="sn-pic rv"><img src="https://vippropertymaintenance.lovable.app/__l5e/assets-v1/c3d71a5f-9a5d-4c9e-86a4-f346cbf21863/snow-truck.jpg" alt="VIP snow removal truck" width="1200" height="800" loading="lazy"></div>
+  <div class="sn-copy">
+    <span class="tag rv"><svg aria-hidden="true"><use href="#i-snow"/></svg>Winter service</span>
+    <h2 class="h rv d1" id="sn-h">Snow &amp; ice removal, <em>all winter long</em></h2>
+    <p class="rv d2">Reliable plowing, shovelling and ice control for homeowners across the GTA, from the crew that looks after your property the rest of the year.</p>
+    <ul class="sn-pts rv d2"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Plowing</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Shovelling</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Ice control</li></ul>
+    <div class="sn-btns rv d3"><a class="b b-lime b-xl" href="#quote" data-snow="1">Request snow removal <svg aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="b b-glass b-xl" href="tel:+19052251717"><svg aria-hidden="true"><use href="#i-phone"/></svg>905-225-1717</a></div>
+    <!-- SNOW SLOTS: add real details from VIP here: snowfall depth that starts service, a "from" price or range for a typical driveway, what the seasonal rate covers, storm response time. -->
+    <div class="sn-fq rv d3"><details class="fq"><summary>What does snow and ice removal include?<i></i></summary><p>Reliable plowing, shovelling and ice control all winter long.</p></details><details class="fq"><summary>How do I get a snow removal quote?<i></i></summary><p>Call 905-225-1717 or send your details. We reply the same day, walk the property with you on-site and send a clear written quote within 48 hours.</p></details><details class="fq"><summary>Which areas do you serve?<i></i></summary><p>Markham, Richmond Hill, North York, Thornhill, Pickering, Ajax, Stouffville, Uxbridge and Port Perry.</p></details></div>
+  </div>
+</div></section>
 
 <section class="pr" aria-labelledby="pr-h"><div class="w">
   <div class="pr-top">
@@ -614,7 +662,7 @@ body.menu-open .nv .nv-burger{background:transparent;border-color:rgba(255,255,2
     <span class="tag dk rv"><svg aria-hidden="true"><use href="#i-leaf"/></svg>Why VIP</span>
     <h2 class="h rv d1" id="wy-h">Property care that stays <em>camera-ready</em></h2>
     <p class="rv d2">From seasonal clean-ups to weekly visits and winter snow removal, one reliable crew looks after your property all year.</p>
-    <div class="ft2s rv d2" id="ft2s"><button class="ft2 on" data-i="0"><span><svg aria-hidden="true"><use href="#i-clock"/></svg></span><b>Same-day response</b><p>Call or send your details and we get back the same day to learn about your property.</p><i></i></button><button class="ft2" data-i="1"><span><svg aria-hidden="true"><use href="#i-doc"/></svg></span><b>Written quote in 48 hours</b><p>We walk the property with you on-site, then send a clear written quote within 48 hours.</p><i></i></button><button class="ft2" data-i="2"><span><svg aria-hidden="true"><use href="#i-users"/></svg></span><b>One reliable crew</b><p>Five core services, one crew. No back-and-forth and no surprises.</p><i></i></button><button class="ft2" data-i="3"><span><svg aria-hidden="true"><use href="#i-badge"/></svg></span><b>Over 35 years experience</b><p>Premium property maintenance, done right, across the Greater Toronto Area.</p><i></i></button></div>
+    <div class="ft2s rv d2" id="ft2s"><button class="ft2 on" data-i="0"><span><svg aria-hidden="true"><use href="#i-clock"/></svg></span><b>Same-day response</b><p>Call or send your details and we get back the same day to learn about your property.</p><i></i></button><button class="ft2" data-i="1"><span><svg aria-hidden="true"><use href="#i-doc"/></svg></span><b>Written quote in 48 hours</b><p>We walk the property with you on-site, then send a clear written quote within 48 hours.</p><i></i></button><button class="ft2" data-i="2"><span><svg aria-hidden="true"><use href="#i-users"/></svg></span><b>One reliable crew</b><p>Nine services, one crew. No back-and-forth and no surprises.</p><i></i></button><button class="ft2" data-i="3"><span><svg aria-hidden="true"><use href="#i-badge"/></svg></span><b>Over 35 years experience</b><p>Premium property maintenance, done right, across the Greater Toronto Area.</p><i></i></button></div>
     <a class="b b-dark rv d3" href="https://vippropertymaintenance.lovable.app/gallery">See our gallery <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </div></section>
@@ -635,7 +683,7 @@ body.menu-open .nv .nv-burger{background:transparent;border-color:rgba(255,255,2
   <div class="ab-big rv" aria-hidden="true"><span>over</span><b>35</b><span>years experience</span></div>
   <div class="ab-copy">
     <span class="tag dk rv"><svg aria-hidden="true"><use href="#i-leaf"/></svg>VIP Property Maintenance</span>
-    <h2 class="h rv d1">Five core services. <em>One reliable crew.</em></h2>
+    <h2 class="h rv d1">Nine services. <em>One reliable crew.</em></h2>
     <p class="rv d2">Premium property care across the Greater Toronto Area. We keep it straightforward: clear quotes, clean work and a crew that shows up on time.</p>
     <div class="ab-list rv d2">
       <div><span><svg aria-hidden="true"><use href="#i-doc"/></svg></span><b>Clear quotes</b><p>A written quote within 48 hours of your on-site estimate.</p></div>
@@ -660,10 +708,12 @@ body.menu-open .nv .nv-burger{background:transparent;border-color:rgba(255,255,2
       <div class="qz-2"><label>Name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
       <label>Email<input name="email" type="email" required autocomplete="email"></label>
       <div class="qz-2"><label>City<select name="city" required><option value="">Select your city</option><option>Markham</option><option>Richmond Hill</option><option>North York</option><option>Thornhill</option><option>Pickering</option><option>Ajax</option><option>Stouffville</option><option>Uxbridge</option><option>Port Perry</option></select></label><label>Service<select name="service" required><option value="">Select a service</option><option>Spring & Fall Clean-ups</option><option>Weekly Property Maintenance</option><option>Lawn Levelling / Rejuvenation</option><option>Pruning</option><option>Gardening Services</option><option>Planting</option><option>Snow & Ice Removal</option><option>Deck Refinishing</option><option>Paver Maintenance</option></select></label></div>
+      <div class="qz-2 qz-snow" id="snowf" hidden><label>Property address<input name="address" autocomplete="street-address"></label><label>Driveway size<input name="driveway" placeholder="e.g. length and width, or number of cars"></label></div>
       <label>Message<textarea name="msg" placeholder="Tell us about your property"></textarea></label>
       <button class="b b-dark b-xl" type="submit">Get Free Quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
       <p class="qz-note">Opens your email app with your details ready to send.</p>
     </form>
+    <div class="qz-done" role="status"><span><svg aria-hidden="true"><use href="#i-check"/></svg></span><h3>Your request is ready</h3><p>Your email app should open with your details filled in. If it does not, email Info@VIPPropertyMaintenance.ca or call 905-225-1717 and we will reply the same day.</p></div>
   </div>
 </div></section>
 </main>
@@ -719,7 +769,11 @@ function tabOn(i){ti=i;tabs.forEach(function(t,k){t.classList.toggle('on',k===i)
 tabs.forEach(function(t,k){t.addEventListener('click',function(){tabOn(k)})});
 if(tabs.length&&io){var o4=new IntersectionObserver(function(es){if(es[0].isIntersecting){tabOn(0);o4.disconnect()}},{threshold:.3});o4.observe(document.getElementById('ft2s'))}
 var f=document.getElementById('qzf');
-f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var body='Name: '+d.get('name')+'\nPhone: '+d.get('phone')+'\nEmail: '+d.get('email')+'\nCity: '+d.get('city')+'\nService: '+d.get('service')+'\n\n'+(d.get('msg')||'');location.href='mailto:Info@VIPPropertyMaintenance.ca?subject='+encodeURIComponent('Free quote request: '+d.get('service')+' ('+d.get('city')+')')+'&body='+encodeURIComponent(body)});
+var sel=f.querySelector('[name=service]'),sf=document.getElementById('snowf');
+function snowT(){var on=sel.value==='Snow & Ice Removal';sf.hidden=!on;[].forEach.call(sf.querySelectorAll('input'),function(i){i.required=on})}
+sel.addEventListener('change',snowT);
+document.querySelectorAll('[data-snow]').forEach(function(a){a.addEventListener('click',function(){sel.value='Snow & Ice Removal';snowT()})});
+f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var body='Name: '+d.get('name')+'\nPhone: '+d.get('phone')+'\nEmail: '+d.get('email')+'\nCity: '+d.get('city')+'\nService: '+d.get('service')+(d.get('address')?'\nAddress: '+d.get('address'):'')+(d.get('driveway')?'\nDriveway size: '+d.get('driveway'):'')+'\n\n'+(d.get('msg')||'');document.getElementById('qz').classList.add('sent');location.href='mailto:Info@VIPPropertyMaintenance.ca?subject='+encodeURIComponent('Free quote request: '+d.get('service')+' ('+d.get('city')+')')+'&body='+encodeURIComponent(body)});
 var yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
 })();
 </script>
